@@ -10,7 +10,7 @@
   <!-- Animated Welcome Badge -->
   <p>
     <img src="https://komarev.com/ghpvc/?username=MusaddiqZaheer&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Visitor Count" />
-    <img src="https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=flat-square&logo=appveyor" alt="Available for Work" />
+    <img src="https://img.shields.com/badge/Status-Available%20for%20Work-brightgreen?style=flat-square&logo=appveyor" alt="Available for Work" />
   </p>
 </div>
 
@@ -75,8 +75,11 @@
   <br><br>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusaddiqZaheer&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   <br><br>
-  <!-- Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="95%" />
+  
+  <!-- Fixed & Working Animated Contribution Graph -->
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub%20Contribution%20Graph" alt="Contribution Graph" width="100%" />
+  </a>
 </div>
 
 ---
