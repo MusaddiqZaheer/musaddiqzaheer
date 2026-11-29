@@ -1,16 +1,16 @@
 <div align="center">
   <!-- Banner Image -->
-  <img src="README.md.jpg" alt="Musaddiq Zaheer Banner" width="100%" />
+  <img src="Banner.jpg" alt="Musaddiq Zaheer Banner" width="100%" />
 
-  <!-- Animated Typing Header -->
+  <!-- Bold & Thick Animated Typing Header -->
   <h1>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Musaddiq+Zaheer+%F0%9F%91%8B;Frontend+Web+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;JavaScript+%26+React+Enthusiast+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Musaddiq+Zaheer+%F0%9F%91%8B;Frontend+Web+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;JavaScript+%26+React+Enthusiast+%E2%9A%A1" alt="Typing SVG" />
   </h1>
 
-  <!-- Animated Welcome Badge -->
+  <!-- Status Badges -->
   <p>
     <img src="https://komarev.com/ghpvc/?username=MusaddiqZaheer&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Visitor Count" />
-    <img src="https://img.shields.com/badge/Status-Available%20for%20Work-brightgreen?style=flat-square&logo=appveyor" alt="Available for Work" />
+    <img src="https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=flat-square&logo=appveyor" alt="Available for Work" />
   </p>
 </div>
 
@@ -76,10 +76,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusaddiqZaheer&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   <br><br>
   
-  <!-- Fixed & Working Animated Contribution Graph -->
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub%20Contribution%20Graph" alt="Contribution Graph" width="100%" />
-  </a>
+  <!-- Working Contribution Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 </div>
 
 ---
