@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. Yahan 'banner.jpg' ki jagah apni image ki file ka naam likhein -->
-  <img src="Readme.md.jpg" alt="Musaddiq Zaheer Banner" width="100%" />
+  <img src="README.md.jpg" alt="Musaddiq Zaheer Banner" width="100%" />
 
   <h1>Hi there, I'm Musaddiq Zaheer 👋</h1>
   <h3>Frontend Developer • UI/UX Designer • JavaScript Developer</h3>
