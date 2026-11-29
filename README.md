@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- Banner Image -->
+  <!-- Banner Image (Agar Banner.jpg hai toh yahi naam rahega) -->
   <img src="Banner.jpg" alt="Musaddiq Zaheer Banner" width="100%" />
 
   <!-- Bold & Thick Animated Typing Header -->
@@ -62,7 +62,6 @@
 
 ### 🏆 GitHub Achievements & Summary
 <div align="center">
-  <!-- Working Profile Summary Cards (Replacement for Trophies) -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MusaddiqZaheer&theme=tokyonight" alt="Profile Summary" width="100%" />
   <br><br>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MusaddiqZaheer&theme=tokyonight" alt="Repos per Language" />
@@ -71,15 +70,13 @@
 
 ---
 
-### 📊 My GitHub Analytics & Contribution Graph
+### 📊 My GitHub Analytics
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MusaddiqZaheer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <br><br>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MusaddiqZaheer&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br><br>
-  
-  <!-- 100% Working Contribution Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&bg_color=1a1b27&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusaddiqZaheer&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
