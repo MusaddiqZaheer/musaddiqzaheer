@@ -136,8 +136,46 @@ I enjoy turning ideas into reality through code and continuously exploring new t
   <b>Thanks for visiting! ✨</b><br/>
   Feel free to star ⭐ any of my repositories if you find them useful.
 </div>
-### 🐍 Contribution Snake
 
-<p align="center">
-  <img src="https://github.com/musaddiqzaheer/musaddiqzaheer/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
+name: Generate Snake
+
+on:
+  # Roz raat 12 baje automatically update
+  schedule:
+    - cron: "0 0 * * *"
+  
+  # Manual bhi chala sakte ho
+  workflow_dispatch:
+
+  # Push pe bhi (optional)
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: musaddiqzaheer
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push Snake to output branch
+        uses: crazy-max/ghaction-github-pages@v3
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
