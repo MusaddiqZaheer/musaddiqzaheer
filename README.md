@@ -1,4 +1,9 @@
+<div align="center">
+  <img src="./<img width="1408" height="768" alt="README md" src="https://github.com/user-attachments/assets/55024517-e77f-4cdc-9e18-342ef7f6903d" />
+" alt="Musaddiq Zaheer Banner" width="100%" />
+</div>
 
+<br/>
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Musaddiq+Zaheer;Full+Stack+Developer;Always+learning+new+things" alt="Typing SVG" />
 </div>
@@ -136,46 +141,5 @@ I enjoy turning ideas into reality through code and continuously exploring new t
   <b>Thanks for visiting! ✨</b><br/>
   Feel free to star ⭐ any of my repositories if you find them useful.
 </div>
-
-name: Generate Snake
-
-on:
-  # Roz raat 12 baje automatically update
-  schedule:
-    - cron: "0 0 * * *"
-  
-  # Manual bhi chala sakte ho
-  workflow_dispatch:
-
-  # Push pe bhi (optional)
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    permissions:
-      contents: write
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: musaddiqzaheer
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake to output branch
-        uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
