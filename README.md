@@ -1,9 +1,14 @@
 <div align="center">
   
-  <!-- Banner Image (Aap isay apne pasand ki anime/tech banner image se replace kar sakte hain) -->
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" width="100%" alt="Banner" />
+  <!-- Top Decorative Vine Border -->
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" width="100%" alt="vine border" />
 
-  <h3 align="center">✨ "As a dreamer, to discover a great human feeling..." ✨</h3>
+  <!-- Anime/Aesthetic Header Banner -->
+  <a href="#">
+    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1200&auto=format&fit=crop" width="100%" style="border-radius: 12px;" alt="Banner" />
+  </a>
+
+  <p><em>✨ "As a dreamer, to discover a great human feeling..." ✨</em></p>
 
 </div>
 
@@ -14,9 +19,16 @@
 <img align="right" src="https://assets.gamedev.net/monthly_2020_03/earth-rotating.gif" width="220" alt="Rotating Earth" />
 
 - ☕ I'm **[Aapka Naam]**, a passionate developer trying to turn chaotic lines of code into clean digital art.
-- 🔭 Right now, I'm deeply focused on my growth as a Full-Stack Web Developer. I'm currently **building applications that scale & solve real-world issues**.
+- 🔭 Right now, I'm deeply focused on my growth as a Full-Stack Web Developer. I'm currently **building web applications that scale & solve real-world issues**.
 - 💬 Ask me about **HTML, CSS, JavaScript, React, Node.js, MongoDB, and Tailwind CSS**.
-- ⚡ Fun fact: "A code is interactive with space. Space is surface; it's startling good the code tells story harmony."
+- ⚡ Fun fact: *"A code is interactive with space. Space is surface; it's startling good the code tells story harmony."*
+
+---
+
+### Project Showcase 🚀
+
+- 💼 **[Project 1 Name](https://github.com/YOUR_GITHUB_USERNAME/repo1)** — *Building responsive and high-performance full-stack web solutions using React and Tailwind.*
+- 📊 **[Project 2 Name](https://github.com/YOUR_GITHUB_USERNAME/repo2)** — *Developing secure backend APIs and handling database schemas with Node.js and MongoDB.*
 
 ---
 
@@ -33,14 +45,7 @@
 
 ---
 
-### Recent Projects 🚀
-
-- **[Project Name 1](https://github.com/YOUR_GITHUB_USERNAME/repo1)** — *Building responsive and high-performance web solutions using React and Tailwind.*
-- **[Project Name 2](https://github.com/YOUR_GITHUB_USERNAME/repo2)** — *Developing secure backend APIs and handling database schemas with Node.js and MongoDB.*
-
----
-
-### GitHub Stats & Metrics 📊
+### GitHub Stats 📊
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
@@ -60,10 +65,4 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:apka.email@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=38bdf8&style=flat-square" alt="Profile Views" />
-</div>
+    <img src="
