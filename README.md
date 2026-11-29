@@ -10,7 +10,7 @@
   <!-- Status Badges -->
   <p>
     <img src="https://komarev.com/ghpvc/?username=MusaddiqZaheer&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Visitor Count" />
-    <img src="https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=flat-square&logo=appveyor" alt="Available for Work" />
+    <img src="https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=flat-square" alt="Available for Work" />
   </p>
 </div>
 
@@ -52,7 +52,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="nextjs" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain-wordmark.svg" alt="firebase" width="45" height="45"/>
-  <img src="https://raw.gifhub.io" alt=""/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="github" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>
@@ -61,27 +60,26 @@
 
 ---
 
-### 🏆 GitHub Trophies
+### 🏆 GitHub Achievements & Summary
 <div align="center">
-  <!-- Direct Markdown Image link for Trophies -->
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=MusaddiqZaheer&theme=tokyonight&margin-w=15&margin-h=15" alt="MusaddiqZaheer's Trophies" />
-  </a>
+  <!-- Working Profile Summary Cards (Replacement for Trophies) -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MusaddiqZaheer&theme=tokyonight" alt="Profile Summary" width="100%" />
+  <br><br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MusaddiqZaheer&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MusaddiqZaheer&theme=tokyonight" alt="Most Commit Language" />
 </div>
 
 ---
 
-### 📊 My GitHub Analytics
+### 📊 My GitHub Analytics & Contribution Graph
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MusaddiqZaheer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <br><br>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MusaddiqZaheer&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusaddiqZaheer&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <br><br>
   
-  <!-- Direct Working Contribution Activity Graph -->
-  <img src="https://activity-graph.herokuapp.com/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <!-- 100% Working Contribution Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&bg_color=1a1b27&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 </div>
 
 ---
