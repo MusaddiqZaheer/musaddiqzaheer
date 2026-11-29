@@ -1,18 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=32&duration=3500&pause=1200&color=00E5A0&center=true&vCenter=true&width=700&lines=Hey+%F0%9F%91%8B%2C+I'm+Musaddiq+Zaheer;Full+Stack+Developer;Building+cool+things+with+code" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<p align="center<div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Musaddiq+Zaheer;Full+Stack+Developer;Always+learning+new+things" alt="Typing SVG" />
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxCJWK/giphy.gif" width="80" />
-</div>
 
 ---
 
@@ -144,15 +135,3 @@ I enjoy turning ideas into reality through code and continuously exploring new t
   <b>Thanks for visiting! ✨</b><br/>
   Feel free to star ⭐ any of my repositories if you find them useful.
 </div>
-  <img src="https://media.giphy.com/media/M9gbBd9jsTT/giphy.gif" width="90" />
-</p>
-
----
-
-### 👨‍💻 About Me
-
-```text
-💻 Full Stack Developer from Pakistan 🇵🇰
-🚀 Passionate about clean code, modern UI & scalable systems
-🌱 Currently exploring System Design, Cloud & AI
-⚡ Love turning ideas into real products
