@@ -52,6 +52,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="nextjs" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain-wordmark.svg" alt="firebase" width="45" height="45"/>
+  <img src="https://raw.gifhub.io" alt=""/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="github" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>
@@ -62,7 +63,10 @@
 
 ### 🏆 GitHub Trophies
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MusaddiqZaheer&theme=tokyonight&no-frame=true&row=1&column=4" alt="GitHub Trophies" />
+  <!-- Direct Markdown Image link for Trophies -->
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=MusaddiqZaheer&theme=tokyonight&margin-w=15&margin-h=15" alt="MusaddiqZaheer's Trophies" />
+  </a>
 </div>
 
 ---
@@ -76,8 +80,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusaddiqZaheer&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   <br><br>
   
-  <!-- Working Contribution Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <!-- Direct Working Contribution Activity Graph -->
+  <img src="https://activity-graph.herokuapp.com/graph?username=MusaddiqZaheer&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 </div>
 
 ---
