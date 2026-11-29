@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Musaddiq+Zaheer;Full+Stack+Developer;Always+learning+new+things" alt="Typing SVG" />
 </div>
@@ -135,3 +136,8 @@ I enjoy turning ideas into reality through code and continuously exploring new t
   <b>Thanks for visiting! ✨</b><br/>
   Feel free to star ⭐ any of my repositories if you find them useful.
 </div>
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://github.com/musaddiqzaheer/musaddiqzaheer/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</p>
